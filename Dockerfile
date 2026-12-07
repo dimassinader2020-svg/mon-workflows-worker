@@ -18,10 +18,11 @@ RUN uv sync --all-packages --frozen --no-dev
 FROM python:3.14-slim AS runtime
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
     PATH="/app/.venv/bin:${PATH}" \
     HEALTH_SERVER_HOST=127.0.0.1 \
     HEALTH_SERVER_PORT=3001 \
     PORT=7860
 COPY --from=build /app /app
 EXPOSE 7860
-CMD ["python", "space_health.py"]
+CMD ["sh", "-c", "echo \"[boot] $(date -u +%FT%TZ) cwd=$(pwd) python=$(command -v python || echo MISSING)\"; exec python -u space_health.py"]
