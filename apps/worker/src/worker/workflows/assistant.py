@@ -5,7 +5,10 @@ import mistralai.workflows as workflows
 from pydantic import BaseModel
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
-GEMINI_MODEL = "gemini-3.5-flash-lite"
+# The pinned model can be saturated (503) or retired without notice: try siblings on retryable
+# outages instead of failing the durable run.
+GEMINI_MODELS = ("gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.5-flash")
+_RETRYABLE_STATUS = (429, 500, 502, 503, 504)
 SYSTEM_PROMPT = "Tu es un assistant francophone, concis et pédagogique."
 MAX_HISTORY = 20
 
@@ -35,11 +38,15 @@ async def demander_gemini(prompt: str, history: list[HistoryMessage]) -> str:
     messages += [{"role": item.role, "content": item.content} for item in history]
     messages.append({"role": "user", "content": prompt})
     async with httpx.AsyncClient(timeout=60) as client:
-        response = await client.post(
-            GEMINI_URL,
-            headers={"Authorization": f"Bearer {key}"},
-            json={"model": GEMINI_MODEL, "messages": messages},
-        )
+        for model in GEMINI_MODELS:
+            response = await client.post(
+                GEMINI_URL,
+                headers={"Authorization": f"Bearer {key}"},
+                json={"model": model, "messages": messages},
+            )
+            if response.status_code in _RETRYABLE_STATUS:
+                continue
+            break
         response.raise_for_status()
         return response.json()["choices"][0]["message"]["content"]
 
