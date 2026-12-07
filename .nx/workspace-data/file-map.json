@@ -1,0 +1,442 @@
+{
+  "version": "6.0",
+  "nxVersion": "24.1.1",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/workflows-exception.mdx",
+        "hash": "1553791181708969784"
+      },
+      {
+        "file": "packages/py/env/pyproject.toml",
+        "hash": "17208879592056766733"
+      },
+      {
+        "file": "deploy/docker/Dockerfile.worker",
+        "hash": "2029050016932215487"
+      },
+      {
+        "file": "packages/py/env/src/env/__init__.py",
+        "hash": "11358655436177772528"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/migration-v2-to-v3.mdx",
+        "hash": "14229171827788587695"
+      },
+      {
+        "file": "deploy/docker/worker-packages/install.sh",
+        "hash": "3364592555736097467"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/scripts/linting/rules/io.yaml",
+        "hash": "16804736543477759066"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/limitations.mdx",
+        "hash": "16450204143977971656"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/identity.md",
+        "hash": "14737972919079078304"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/workflows.mdx",
+        "hash": "13718740593993736178"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/durable-agents.mdx",
+        "hash": "8610701063863403343"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/triggers.md",
+        "hash": "5491583933114279397"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/managed-deployments.mdx",
+        "hash": "15629514556185817036"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/concurrency.mdx",
+        "hash": "7499665196813832580"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/search-keys.mdx",
+        "hash": "4958655175610359684"
+      },
+      {
+        "file": "package.json",
+        "hash": "5928669218856207285"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/getting-started/core-concepts.mdx",
+        "hash": "17511931058801962627"
+      },
+      {
+        "file": ".gitattributes",
+        "hash": "4840891427466307439"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/testing.md",
+        "hash": "3274903694527688718"
+      },
+      {
+        "file": "packages/py/utils/tests/test_mistral.py",
+        "hash": "61078428779081707"
+      },
+      {
+        "file": ".dockerignore",
+        "hash": "864336647094713287"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/getting-started/python-sdk.mdx",
+        "hash": "9203088111491389449"
+      },
+      {
+        "file": "bun.lock",
+        "hash": "12123770888556912059"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/getting-started/your-first-workflow.mdx",
+        "hash": "15965774241864472285"
+      },
+      {
+        "file": "uv.lock",
+        "hash": "9294216958407559959"
+      },
+      {
+        "file": "packages/py/cli/src/cli/__main__.py",
+        "hash": "11586419294339632398"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/rate-limiting.mdx",
+        "hash": "15367055569974374070"
+      },
+      {
+        "file": "nx.json",
+        "hash": "1165422517308219285"
+      },
+      {
+        "file": "packages/py/cli/src/cli/main.py",
+        "hash": "1346319463940065195"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/diagnostics.md",
+        "hash": "1544289776150163117"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/workflow_testing.md",
+        "hash": "8113448244042633997"
+      },
+      {
+        "file": "tools/uv.sh",
+        "hash": "14309612874141764267"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/pipeline_pattern.md",
+        "hash": "8698371219146545957"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/assist-workflows.mdx",
+        "hash": "14274446882567853145"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/secure-workflows.mdx",
+        "hash": "11838156276231530299"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/handling-large-data.mdx",
+        "hash": "9299844924318028125"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/SKILL.md",
+        "hash": "13648169964128243593"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/scheduling.mdx",
+        "hash": "13325514196164027082"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/scripts/linting/rules/structure.yaml",
+        "hash": "16029764128263460754"
+      },
+      {
+        "file": "packages/py/cli/pyproject.toml",
+        "hash": "5902881058817654951"
+      },
+      {
+        "file": "tools/install.sh",
+        "hash": "12897176091449031358"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/scripts/test_workflow.py",
+        "hash": "4645926816275551443"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/deploy.md",
+        "hash": "15902363169844314206"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/observability.mdx",
+        "hash": "7730324660577912912"
+      },
+      {
+        "file": "packages/py/cli/tests/test_commands.py",
+        "hash": "9046827139795221129"
+      },
+      {
+        "file": "packages/py/env/src/env/app.py",
+        "hash": "13237443505632714771"
+      },
+      {
+        "file": "mistral.json",
+        "hash": "3099435931615213504"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/streaming-consumption.mdx",
+        "hash": "228012548577252383"
+      },
+      {
+        "file": "packages/py/env/src/env/py.typed",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "packages/py/env/src/env/logging.py",
+        "hash": "9945606425498773556"
+      },
+      {
+        "file": "packages/py/env/src/env/telemetry.py",
+        "hash": "4437143613959794673"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/execution_ids.md",
+        "hash": "7918800921249094844"
+      },
+      {
+        "file": "packages/py/env/src/env/gateway.py",
+        "hash": "8901655150145829342"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/getting-started/introduction.mdx",
+        "hash": "14103210971207526001"
+      },
+      {
+        "file": "tools/normalise-lockfiles.sh",
+        "hash": "281725762775161709"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/external-api-integration.mdx",
+        "hash": "14326985721660065223"
+      },
+      {
+        "file": "packages/py/utils/src/utils/__init__.py",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/getting-started/installation.mdx",
+        "hash": "16968168892930464189"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "14082253754480702580"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/streaming.mdx",
+        "hash": "5043826312765166121"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/error-codes.mdx",
+        "hash": "262738467079504429"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/dependency-injection.mdx",
+        "hash": "7998137989402217785"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/activities.mdx",
+        "hash": "1402530661800917583"
+      },
+      {
+        "file": "packages/py/utils/src/utils/mistral.py",
+        "hash": "1007053343742219785"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/workflows-plugins.mdx",
+        "hash": "5038720620394140181"
+      },
+      {
+        "file": "packages/py/utils/src/utils/logging.py",
+        "hash": "10584065328039334403"
+      },
+      {
+        "file": "tools/lib.sh",
+        "hash": "14926058449808599345"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/mistral_mcp.md",
+        "hash": "6233982162267724121"
+      },
+      {
+        "file": "packages/py/env/src/env/_base.py",
+        "hash": "13045394569997407167"
+      },
+      {
+        "file": "pyproject.toml",
+        "hash": "5585001294229668266"
+      },
+      {
+        "file": ".python-version",
+        "hash": "4112634268047469590"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/signals-queries-updates.mdx",
+        "hash": "13392948744683004662"
+      },
+      {
+        "file": "bunfig.toml",
+        "hash": "18381327140495664511"
+      },
+      {
+        "file": "packages/py/utils/src/utils/py.typed",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/scripts/linting/rules/imports.yaml",
+        "hash": "10448675395017713020"
+      },
+      {
+        "file": "packages/py/env/tests/test_deployed_app_name.py",
+        "hash": "15224937866936164004"
+      },
+      {
+        "file": "packages/py/env/src/env/workflows.py",
+        "hash": "4108220951137057967"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/scripts/linting/rules/determinism.yaml",
+        "hash": "3172590385432639070"
+      },
+      {
+        "file": ".nxignore",
+        "hash": "6006731837424911301"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/payload-encoding.mdx",
+        "hash": "13768546900407229295"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/connectors.mdx",
+        "hash": "14078217171367502103"
+      },
+      {
+        "file": "packages/py/utils/src/utils/telemetry.py",
+        "hash": "8113827939488053984"
+      },
+      {
+        "file": "packages/py/cli/src/cli/__init__.py",
+        "hash": "17898932200629745286"
+      },
+      {
+        "file": "packages/py/utils/pyproject.toml",
+        "hash": "6994994894083983825"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/assist-workflows-output.mdx",
+        "hash": "16672793006459392245"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/assist-workflows-platform.mdx",
+        "hash": "9526313798502376545"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/triage.md",
+        "hash": "16583173171082351049"
+      },
+      {
+        "file": "packages/py/cli/src/cli/commands/__init__.py",
+        "hash": "17805449735872907931"
+      },
+      {
+        "file": "packages/py/env/src/env/mistral.py",
+        "hash": "16744507228541166449"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/getting-started/value-proposition.mdx",
+        "hash": "4479125768848059333"
+      },
+      {
+        "file": "packages/py/env/src/env/_mistral_secrets.py",
+        "hash": "9188594323299004276"
+      },
+      {
+        "file": ".env.example",
+        "hash": "1864046765340808040"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/_deployment-patterns.mdx",
+        "hash": "14301809455574045232"
+      },
+      {
+        "file": ".agents/skills/capability-workflows/references/guides/local-execution.mdx",
+        "hash": "16463943570890055152"
+      }
+    ],
+    "projectFileMap": {
+      "worker": [
+        {
+          "file": "apps/worker/project.json",
+          "hash": "6356665590719033995"
+        },
+        {
+          "file": "apps/worker/pyproject.toml",
+          "hash": "12592341109916947296"
+        },
+        {
+          "file": "apps/worker/src/worker/__init__.py",
+          "hash": "13956480054134637175"
+        },
+        {
+          "file": "apps/worker/src/worker/entrypoints/__init__.py",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/worker/src/worker/entrypoints/dev.py",
+          "hash": "4051155233848727605"
+        },
+        {
+          "file": "apps/worker/src/worker/entrypoints/worker.py",
+          "hash": "16993516303998830294"
+        },
+        {
+          "file": "apps/worker/src/worker/workflows/__init__.py",
+          "hash": "2393822466344151921"
+        },
+        {
+          "file": "apps/worker/src/worker/workflows/assistant.py",
+          "hash": "10657500696255810518"
+        },
+        {
+          "file": "apps/worker/src/worker/workflows/salutation.py",
+          "hash": "9952279832923128645"
+        },
+        {
+          "file": "apps/worker/tests/support/http_clients.py",
+          "hash": "11327463781487132010"
+        },
+        {
+          "file": "apps/worker/tests/test_graceful_shutdown.py",
+          "hash": "4778789527829852454"
+        },
+        {
+          "file": "apps/worker/tests/test_repeated_stop_signals.py",
+          "hash": "10714284024342796295"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "9301332091621578934",
+  "lockFileHash": "14545773950995004400",
+  "typescriptResolvable": true,
+  "catalogsHash": "138091512309201962"
+}

@@ -1,0 +1,44 @@
+{
+  "apps/worker": {
+    "root": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.semgrep": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.semgrep.executor": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.semgrep.options.command": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.semgrep.options.cwd": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.semgrep.options": [
+      "apps/worker/project.json",
+      "nx/core/project-json"
+    ]
+  }
+}

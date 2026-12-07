@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 4,
+  "kind": "app",
+  "name": "mon-workflows",
+  "deployment": {
+    "organizationId": "72918060-38aa-48b9-8cb6-5eed28df7202",
+    "workspaceId": "8ba7a208-7261-448a-94df-12ef081b8917",
+    "workflow": "mon-workflows-worker"
+  },
+  "modules": [
+    {
+      "type": "app",
+      "name": "worker",
+      "path": "apps/worker",
+      "routes": [],
+      "port": null,
+      "serve": "worker",
+      "runtime": "python",
+      "build": {
+        "context": ".",
+        "dockerfile": "deploy/docker/Dockerfile.worker"
+      },
+      "platform": "workflows",
+      "dev": {
+        "startCommand": "bash ../../tools/uv.sh run --all-packages python -m worker.entrypoints.dev"
+      }
+    }
+  ]
+}
